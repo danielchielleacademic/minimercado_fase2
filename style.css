@@ -1,0 +1,152 @@
+/* =========================
+   Reset básico e layout
+========================= */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   Corpo da página e flex para footer fixo
+========================= */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f2f4f7; /* fundo claro */
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   Área principal (main) flexível
+========================= */
+main {
+  flex: 1; 
+  padding: 20px 0;
+}
+
+/* =========================
+   Rodapé
+========================= */
+footer {
+  text-align: center;
+  background-color: #f8f9fa;
+  color: #555;
+  border-top: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+/* =========================
+   Seções (cards de conteúdo)
+========================= */
+section {
+  max-width: 1000px;
+  margin: 0 auto 50px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Títulos das seções */
+section h2 {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Listas dentro das seções */
+section ul {
+  list-style: none;
+  padding: 0;
+}
+
+section ul li {
+  background-color: #f8f9fa;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+section ul li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Links dentro das listas */
+section ul li a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+section ul li a:hover {
+  color: #0056b3;
+}
+
+/* =========================
+   Cards (produtos e contato)
+========================= */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* =========================
+   Carrossel de destaques
+========================= */
+#destaquesCarousel .carousel-item img {
+  max-height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: inline-block;
+  text-align: center;
+  margin: 5px 0;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+/* =========================
+   Títulos e parágrafos
+========================= */
+h5 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
